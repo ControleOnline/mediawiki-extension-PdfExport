@@ -1,0 +1,19 @@
+{
+	"name": "controleonline/mediawiki-extension-pdfexport",
+	"description": "MediaWiki extension: \"Download PDF\" on content pages, printed by the browser without the skin menus.",
+	"type": "mediawiki-extension",
+	"license": "GPL-2.0-or-later",
+	"homepage": "https://github.com/ControleOnline/mediawiki-extension-PdfExport",
+	"authors": [
+		{
+			"name": "Controle Online"
+		}
+	],
+	"require": {
+		"php": ">=7.4.3"
+	},
+	"support": {
+		"issues": "https://github.com/ControleOnline/mediawiki-extension-PdfExport/issues",
+		"wiki": "https://github.com/ControleOnline/mediawiki-extension-PdfExport/wiki"
+	}
+}
