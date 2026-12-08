@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "rc": 1,
+  "branch": "rc/1.0.0-rc.1",
+  "baseMaster": "56f683445c5ef4c4747ae5f4981de3163d1076c7",
+  "baseTag": null,
+  "tasks": [
+    1846
+  ],
+  "taskRepository": "ControleOnline/app-community",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/mediawiki-extension-PdfExport": "491d0ec77c04ac527fb60be7aec1b652155db0b9"
+  }
+}
