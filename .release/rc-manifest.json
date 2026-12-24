@@ -1,15 +1,21 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "rc": 1,
-  "branch": "rc/1.0.0-rc.1",
-  "baseMaster": "56f683445c5ef4c4747ae5f4981de3163d1076c7",
-  "baseTag": null,
+  "branch": "rc/1.0.1-rc.1",
+  "baseMaster": "5adac0003df05ed5931dddc66161a73f462c89ab",
+  "baseTag": "v1.0.0",
   "tasks": [
-    1846
+    5
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/mediawiki-extension-PdfExport",
   "frozen": true,
   "repositories": {
-    "ControleOnline/mediawiki-extension-PdfExport": "491d0ec77c04ac527fb60be7aec1b652155db0b9"
+    "ControleOnline/mediawiki-extension-PdfExport": "85d51a230422911acf5650ebb4a04884d91e4b90"
+  },
+  "sources": {
+    "task-5": "fa0937b35efb9a391d4345c00881757013a3d64a"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
   }
 }
